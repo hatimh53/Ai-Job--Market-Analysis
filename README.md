@@ -37,6 +37,7 @@ How salary scales with the number of technical skills held (0–5), split by exp
 
 ### Hiring Urgency vs Job Openings
 Share of total open positions by hiring urgency level.
+
 ![Hiring Urgency](images/Hiring_distribution.png)
 
 
