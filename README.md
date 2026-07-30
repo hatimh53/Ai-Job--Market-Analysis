@@ -5,11 +5,11 @@ This project analyzes trends in AI and data-related job postings (AI Engineer, M
 
 
 ## 🎯 Objectives
-- Practice a full analyst workflow: SQL → Python → visualization → insights
-- Identify which factors (skills, experience, company size, etc.) genuinely affect salary in AI/data roles
-- Test assumptions with data instead of accepting them at face value
-- Validate (or reject) common hiring beliefs, such as whether education level or years of experience actually predict pay
-- Turn findings into clear, practical recommendations for job-seekers
+- Practice a full analyst workflow: SQL → Python → visualization → insights.
+- Identify which factors (skills, experience, company size, etc.) genuinely affect salary in AI/data roles.
+- Test assumptions with data instead of accepting them at face value.
+- Validate (or reject) common hiring beliefs, such as whether education level or years of experience actually predict pay.
+- Turn findings into clear, practical recommendations for job-seekers.
 
 
 ## 🛠 Tools & Libraries
@@ -29,10 +29,12 @@ This project analyzes trends in AI and data-related job postings (AI Engineer, M
 
 ### Salary breakdown
 Avg salary by different parameters.
+
 ![Salary by Experience](images/Avg_salary_breakdown.png)
 
 ### Skill Count vs Salary
 How salary scales with the number of technical skills held (0–5), split by experience level.
+
 ![Skill Count vs Salary](images/Salary_by_skillcount.png)
 
 ### Hiring Urgency vs Job Openings
@@ -62,4 +64,4 @@ This project shows that in AI/data hiring (within this dataset), **what you can 
 
 ⚠️ Note: Dataset is synthetic, built for practicing cleaning & analysing. Just for study purpose.
 ---
-⭐ If you found this project useful, feel free to explore the notebook and leave a star on the repo!
+⭐ If you found this project useful, feel free to explore the notebook and leave a star on the repo!!
